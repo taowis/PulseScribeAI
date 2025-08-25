@@ -1,0 +1,6 @@
+Patient: I've had a cough for five days and a low fever. I'm drinking less water and feel tired.
+Clinician: Any shortness of breath or chest pain?
+Patient: No shortness of breath, no chest pain. Some sore throat.
+Clinician: Any chronic illnesses or meds?
+Patient: No chronic conditions. Paracetamol as needed.
+Clinician: OK, let's examine...
